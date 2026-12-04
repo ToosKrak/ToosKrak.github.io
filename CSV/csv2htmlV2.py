@@ -62,7 +62,8 @@ NoAankomend = len(totalAankomend)
 
 NoAankomendGeheim = len(total)-len(totalBev)
 
-with open("CSV/Optredens.html", "w", encoding="utf-8") as f:
+
+with open("Code/Optredens1.html", "w", encoding="utf-8") as f:
     f.write(header_file_content)
     for gig in totalAankomend:
         f.write("\n")
@@ -74,7 +75,7 @@ with open("CSV/Optredens.html", "w", encoding="utf-8") as f:
         f.write("				<td> " + gig[3] + " </td>\n")
         f.write("		    </tr>\n")
 
-    f.write("		</table>\n\n		<hr>\n		<h2>Afgelopen optredens</h2>\n		<p>Hier kan je ons niet meer live zien, omdat het al geweest is.</p>\n\n		<table>")
+    f.write("		</table>\n\n		<hr>\n		<h2>Afgelopen optredens!</h2>\n		<p>Hier kan je ons niet meer live zien, omdat het al geweest is.</p>\n\n		<table class='optredens'>")
     f.write("\n")
     f.write("			<tr>\n")
     f.write("    			<th>Zaal</th>\n")

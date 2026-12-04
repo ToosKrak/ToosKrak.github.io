@@ -205,22 +205,22 @@ a{
 	color:						#81afff;
 }
 
-table{
+table.optredens{
 	width:						100%;
 	color:						#E6E6E6;
     table-layout:				fixed;
 }
 
-th{
+table.optredens th{
 	text-align:					left;
 
 }
 
-table,tr{
+table.optredens,table.optredens tr{
     padding-bottom:				30px;
 }
 
-td{
+table.optredens td{
 	vertical-align: 			top;
 }
 
@@ -344,4 +344,24 @@ img.bandleden{
 	flex-basis: 				500px;
 	flex-shrink: 				1;
 	flex-grow: 					1;
+}
+
+
+
+/* EPK */
+table.TableEPK{
+	width: 						100%;
+    display:					flex;
+	gap: 						30px;
+	justify-content: 			left;
+	align-content: 				space-evenly;
+	flex-wrap: 					wrap;
+	border-collapse: 			collapse;
+	border-left: 				1px solid #E6E6E6;
+}
+table.TableEPK td{
+	border-left: 				1px solid #E6E6E6;
+	border-right: 				1px solid #E6E6E6;
+	padding-left: 				10px;
+	padding-right:				10px;
 }
