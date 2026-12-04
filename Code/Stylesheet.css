@@ -176,6 +176,24 @@ nav ul li a:hover {
 	color: 						#E6E6E6;
 } 
 
+header a:hover{
+	background-color: 			#00000000;
+}
+
+header{
+	display:					flex;
+	justify-content: 			space-between;
+}
+
+
+header h1{
+	align-self: last baseline;
+}
+
+li{
+	list-style-position: inside;	
+}
+
 
 
 a:hover{
