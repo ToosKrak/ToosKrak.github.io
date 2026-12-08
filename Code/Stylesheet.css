@@ -357,7 +357,7 @@ table.TableEPK{
 	align-content: 				space-evenly;
 	flex-wrap: 					wrap;
 	border-collapse: 			collapse;
-	border-left: 				1px solid #E6E6E6;
+	border: 					1px solid #E6E6E6;
 }
 table.TableEPK td{
 	border-left: 				1px solid #E6E6E6;
